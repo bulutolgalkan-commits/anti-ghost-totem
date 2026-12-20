@@ -86,7 +86,7 @@ public class AntiGhostTotem implements ClientModInitializer {
         if (mismatchTicks >= MISMATCH_THRESHOLD && cooldown == 0) {
             resync(mc, p);
             cooldown = RESYNC_COOLDOWN;
-            warnTicks = 30;
+            warnTicks = 0;
             mismatchTicks = 0;
         }
     }
