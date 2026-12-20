@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "antighosttotem",
+  "version": "${version}",
+  "name": "Anti Ghost Totem",
+  "description": "Detects client/server totem desync (ghost totems) and forces a server resync. No automation, no auto-totem.",
+  "authors": ["YOUR_NAME"],
+  "license": "MIT",
+  "contact": { "sources": "https://github.com/YOUR_NAME/anti-ghost-totem" },
+  "environment": "client",
+  "entrypoints": { "client": ["dev.antighost.AntiGhostTotem"] },
+  "mixins": ["antighosttotem.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.8", "java": ">=21", "fabric-api": "*" }
+}
